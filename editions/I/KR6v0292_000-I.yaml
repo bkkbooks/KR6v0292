@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0292/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楊暎香等八十人造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0091.xml
+    old_id: I01n0091
+hash: sha256:083481331ab13cd7df20441bbcac5b284b9fb6be93e89e122a129e05d17d927c

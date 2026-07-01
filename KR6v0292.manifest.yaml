@@ -1,0 +1,72 @@
+canonical_identifier: bkk:krp/KR6v0292/v1
+canonical_location: https://kanripo.org/bkk/KR6v0292/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楊暎香等八十人造像記
+  identifiers:
+    alt_id:
+    - I01n0091
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0091.xml
+    old_id: I01n0091
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0292_000.yaml, hash: 'sha256:083481331ab13cd7df20441bbcac5b284b9fb6be93e89e122a129e05d17d927c'}
+  - {seq: 1, filename: KR6v0292_001.yaml, hash: 'sha256:54e423c2e8b3083e03ebfbbaf961b4ff9c9ea26856733e2b77be0f08033a6cb2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0292_001.markers.yaml, hash: 'sha256:022b799f66da73f2db5865de666eb23ae1ea08903261eda97e189cf5b5060dc4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0292_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 984
+  label: 楊暎香等八十人造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0292_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0292_I_001-mulu-2
+    span:
+    - body
+    - 724
+    - 724
+  label: 之二　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0292_I_001-mulu-3
+    span:
+    - body
+    - 912
+    - 912
+  label: 之三　碑側
+  type: mulu
+  level: 1
+hash: sha256:d74757a5a5ea69248b8c0e976767c14bf5e3325a75da7e648532e4c941b69f33
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
